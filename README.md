@@ -1,5 +1,5 @@
 # Abdul Rehman
-AI and ML Student building live ML apps with Python, SQL, Scikit-Learn and Streamlit. Learning LLMs and RAG.
+AI and ML Developer building live ML apps with Python, SQL, Scikit-Learn and Streamlit. Learning LLMs and RAG.
 
 ## Projects
 - Customer Churn Predictor, 80.7% accuracy, live Streamlit app
