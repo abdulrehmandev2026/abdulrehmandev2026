@@ -6,5 +6,5 @@ AI and ML Student building live ML apps with Python, SQL, Scikit-Learn and Strea
 - Heart Disease Risk Predictor, Random Forest, live Streamlit app
 - Student Exam Score Predictor, Random Forest, live Streamlit app
 
-Open to AI/ML intern and junior roles, remote or hybrid.
+Open to AI/ML intern and junior roles in Faisalabad on-site, or remote/hybrid.
 LinkedIn: https://www.linkedin.com/in/abdulrehmann-dev2026/
